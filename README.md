@@ -1,4 +1,4 @@
-# Hi, I'm Nikos 👋
+# Hi, I'm Nikolas 👋
 
 Third-year student at the Department of Digital Industry Technologies (NKUA), Athens. I build Android and web apps, contribute to open source, and I'm writing my thesis on explainable AI. Outside university I run a small video editing business and build and repair PCs.
 
